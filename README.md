@@ -2,7 +2,7 @@
 
 Cinematic one-pager for **Jake** — owner / lead technician. Affordable AC & HVAC services in Ottawa.
 
-**Live:** (see Vercel after deploy)  
+**Live:** https://adil-044.github.io/emergency-hvac-ottawa/  
 **Brand site:** https://www.emergencyhvacottawa.com  
 **Phone:** 613-818-4496
 
