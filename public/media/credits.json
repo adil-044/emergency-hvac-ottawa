@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "hero",
+    "id": 34687846,
+    "photographer": "Zhengyang TIAN",
+    "url": "https://www.pexels.com/photo/urban-apartment-building-with-air-conditioners-34687846/"
+  },
+  {
+    "slug": "furnace",
+    "id": 10847199,
+    "photographer": "\u0110\u1ed7 Huy Ho\u00e0ng",
+    "url": "https://www.pexels.com/photo/white-top-load-washing-machine-and-dryer-inside-the-room-10847199/"
+  },
+  {
+    "slug": "tech",
+    "id": 32497161,
+    "photographer": "Kathleen Austin Kuhn",
+    "url": "https://www.pexels.com/photo/technician-inspecting-outdoor-hvac-unit-32497161/"
+  },
+  {
+    "slug": "family",
+    "id": 5353883,
+    "photographer": "Curtis Adams",
+    "url": "https://www.pexels.com/photo/front-view-of-a-house-5353883/"
+  },
+  {
+    "slug": "heatpump",
+    "id": 20046692,
+    "photographer": "alpha innotec",
+    "url": "https://www.pexels.com/photo/air-conditioner-on-outside-wall-20046692/"
+  },
+  {
+    "slug": "ambient",
+    "id": 7614533,
+    "user": "Max Vakhtbovych"
+  }
+]

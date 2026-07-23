@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Scene: Ottawa homeowner, AC/furnace stress, needs honest local tech */
+  /* Strategy: restrained cool trust + amber call signal */
+  --bg: #0c1218;
+  --surface: #151d27;
+  --elevated: #1c2633;
+  --ice: #6eb6e0;
+  --ice-dim: #3d7aa3;
+  --amber: #e8a54b;
+  --amber-hover: #f0b85e;
+  --text: #eef3f8;
+  --muted: #9aabbc;
+  --faint: #5c6d7e;
+  --line: #2a3644;
+  --paper: #e8eef4;
+  --paper-ink: #121820;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+html {
+  scroll-behavior: auto;
+  background: var(--bg);
+}
+
+body {
+  color: var(--text);
+  background: var(--bg);
+  font-family: var(--font-karla), system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: var(--font-barlow), system-ui, sans-serif;
+}
+
+.hvac-word {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+  padding-bottom: 0.06em;
+  margin-bottom: -0.06em;
+}
+.hvac-word-inner {
+  display: inline-block;
+  will-change: transform;
+}
+
+.media-frame {
+  border: 1px solid rgba(238, 243, 248, 0.12);
+  transition:
+    border-color 0.4s var(--ease-out-expo),
+    transform 0.55s var(--ease-out-expo);
+}
+.media-frame:hover {
+  border-color: rgba(110, 182, 224, 0.55);
+}
+.media-frame img,
+.media-frame video {
+  transition: transform 0.75s var(--ease-out-expo);
+}
+.media-frame:hover img,
+.media-frame:hover video {
+  transform: scale(1.05);
+}
+
+.offer-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  transition:
+    border-color 0.35s var(--ease-out-expo),
+    transform 0.45s var(--ease-out-expo),
+    box-shadow 0.45s var(--ease-out-expo);
+}
+.offer-card:hover {
+  border-color: rgba(232, 165, 75, 0.45);
+  transform: translateY(-4px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .media-frame,
+  .media-frame img,
+  .media-frame video,
+  .offer-card {
+    transition: none !important;
+  }
+  .offer-card:hover {
+    transform: none;
+  }
+}
